@@ -30,3 +30,9 @@ const cuadernosSueltos = stock % capacidadCaja;
 
 console.log(`Cajas completas: ${cajasCompletas}`);
 console.log(`Cuadernos sueltos: ${cuadernosSueltos}`);
+
+const esClienteFrecuente = true;
+
+const envioGratis = total >= 50000 || esClienteFrecuente;
+
+console.log(`¿Tiene envío gratis?: ${envioGratis}`);
